@@ -1,0 +1,24 @@
+{
+  "name": "lipo-tracker",
+  "version": "1.0.0",
+  "description": "> Track the life of your FPV LiPo packs from first charge to retirement.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arkalon76/lipo-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/arkalon76/lipo-tracker/issues"
+  },
+  "homepage": "https://github.com/arkalon76/lipo-tracker#readme",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
